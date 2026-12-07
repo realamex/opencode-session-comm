@@ -1,0 +1,40 @@
+{
+  "plugins": [
+    {
+      "package": "github:realamex/opencode-session-comm",
+      "options": {
+        "profiles": {
+          "plan": {
+            "plan": "google/gemini-2.5-pro"
+          },
+          "exec": {
+            "plan": "openai/gpt-5",
+            "build": "openai/gpt-5"
+          }
+        }
+      }
+    }
+  ],
+  "policies": [
+    {
+      "action": "tool.use",
+      "resource": "spawn_session:*",
+      "effect": "allow"
+    },
+    {
+      "action": "tool.use",
+      "resource": "ask:*",
+      "effect": "allow"
+    },
+    {
+      "action": "tool.use",
+      "resource": "send:*",
+      "effect": "allow"
+    },
+    {
+      "action": "tool.use",
+      "resource": "answer:*",
+      "effect": "allow"
+    }
+  ]
+}
