@@ -43,4 +43,6 @@ For a local clone, `./install.sh --all` links both the plugin and skill; `./inst
 - Use **`opencode-session-comm`** when you only need multi-session collaboration inside a single local OpenCode service.
 - Use **[cmux-municate](https://github.com/realamex/cmux-municate)** when you need collaboration across `cmux` workspaces or across different agent harnesses (OpenCode, `agy`, Claude Code, Codex, etc.).
 
-Detailed notes in `docs/` are maintained in Chinese only. We cannot maintain translations; feel free to use AI to translate them.
+## Documentation
+
+Sorry—due to limited time and energy, I do not maintain multi-language translations for the other docs. All detailed documentation in [`docs/`](docs/) is written in Chinese; please use an AI tool to translate it as needed.
