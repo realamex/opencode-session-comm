@@ -57,7 +57,7 @@ flowchart LR
 
 ## 三、工具契约与校验规则
 
-三个工具均以直调方式注册（不走 Code Mode），；仍受 OpenCode 的 `permissions` 和 `policies` 约束。
+三个工具均以直调方式注册（不走 Code Mode），仍受 OpenCode 的 `permissions` 和 `policies` 约束。
 
 | 工具 | 语义 | 必填输入 | 配对关系 |
 | --- | --- | --- | --- |

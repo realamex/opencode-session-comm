@@ -97,7 +97,7 @@ Use when the cold-start brief does **not** carry an explicit modification plan (
 - 范围边界：<需要关注与无需展开的部分>
 
 ### 协作规则
-- 仅在排查过程中确实缺少上游背景或决策信息时，加载 `session-qa` skill 用 `ask` 向 `[spawn from=…]` 标注的源会话提问。
+- 仅在排查过程中确实缺少上游背景或决策信息时，按本 Skill 的 Asking 小节，用 `ask` 向 `[spawn from=…]` 标注的源会话提问。
 - 无需就分析结果向源会话发送 `send`、`ask` 或 `answer`。
 ```
 
